@@ -1,0 +1,15 @@
+:root{--teal:#0f766e;--line:#e8b4c4;--text:#222;--muted:#555}
+*{box-sizing:border-box}
+body{font-family:"Noto Sans CJK KR","Noto Sans KR","Helvetica Neue",Arial,sans-serif;color:var(--text);line-height:1.55;font-size:14px;max-width:820px;margin:0 auto;padding:40px 32px}
+h1{color:var(--teal);font-size:34px;margin:0 0 6px}
+h2{color:var(--teal);font-size:18px;margin:0 0 8px}
+.contact{color:var(--muted);margin:0 0 14px}
+.contact a,a{color:var(--teal)}
+section{padding:14px 0;border-top:1.5px solid var(--line)}
+section.first{border-top:none;padding-top:0}
+p{margin:4px 0}
+ul{margin:4px 0 4px 18px;padding:0}
+li{margin:3px 0}
+.sub{color:var(--muted)}
+.lang{float:right;font-size:12px}
+@media print{body{padding:0;font-size:12.5px}section{break-inside:avoid}.lang{display:none}@page{size:A4;margin:16mm 15mm}}
