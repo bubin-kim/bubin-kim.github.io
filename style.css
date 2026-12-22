@@ -3,6 +3,7 @@
 @font-face{font-family:"NanumSquareRound";font-weight:800;font-display:swap;src:url("fonts/NanumSquareRoundEB.woff2") format("woff2")}
 :root{--green:#00462A;--ink:#000;--soft:#3a3a3a;--rule:#c9c9c9}
 *{box-sizing:border-box}
+body{word-break:keep-all;overflow-wrap:break-word;line-break:strict;text-wrap:pretty}
 body{margin:0;background:#fff;color:var(--ink);font-family:"NanumSquareRound","Noto Sans KR","Helvetica Neue",Arial,sans-serif;font-size:14px;line-height:1.55}
 a{color:var(--green)}
 .lang{position:absolute;top:14px;right:22px;font-size:12px}
